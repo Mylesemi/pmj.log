@@ -1,23 +1,23 @@
 {
   "status": "ok",
-  "updatedAt": "2026-11-28T07:59:02.176546+00:00",
+  "updatedAt": "2026-11-28T16:56:52.743107+00:00",
   "sites": {
     "nadle": {
       "today": {
-        "visitors": 2,
-        "views": 5
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
-        "visitors": 3,
-        "views": 8
+        "visitors": 4,
+        "views": 20
       },
       "days30": {
-        "visitors": 3,
-        "views": 9
+        "visitors": 4,
+        "views": 21
       },
       "all": {
-        "visitors": 3,
-        "views": 9
+        "visitors": 4,
+        "views": 21
       }
     },
     "taxis-web": {
@@ -44,8 +44,8 @@
         "views": 0
       },
       "days7": {
-        "visitors": 4,
-        "views": 34
+        "visitors": 3,
+        "views": 13
       },
       "days30": {
         "visitors": 4,
@@ -58,8 +58,8 @@
     },
     "sigma": {
       "today": {
-        "visitors": 1,
-        "views": 1
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 2,
@@ -76,20 +76,20 @@
     },
     "character-adv": {
       "today": {
-        "visitors": 1,
-        "views": 1
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
-        "visitors": 50,
-        "views": 130
+        "visitors": 7,
+        "views": 23
       },
       "days30": {
         "visitors": 50,
-        "views": 130
+        "views": 132
       },
       "all": {
         "visitors": 50,
-        "views": 130
+        "views": 132
       }
     },
     "fam": {
@@ -112,20 +112,20 @@
     },
     "dodgepoop": {
       "today": {
-        "visitors": 1,
-        "views": 2
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 4,
         "views": 11
       },
       "days30": {
-        "visitors": 8,
-        "views": 19
+        "visitors": 9,
+        "views": 23
       },
       "all": {
-        "visitors": 8,
-        "views": 19
+        "visitors": 9,
+        "views": 23
       }
     },
     "udongjeon": {
@@ -166,8 +166,8 @@
     },
     "land-scout": {
       "today": {
-        "visitors": 1,
-        "views": 1
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 1,
@@ -184,20 +184,20 @@
     },
     "pmj-log": {
       "today": {
-        "visitors": 4,
-        "views": 34
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
-        "visitors": 6,
-        "views": 83
+        "visitors": 5,
+        "views": 58
       },
       "days30": {
         "visitors": 7,
-        "views": 114
+        "views": 115
       },
       "all": {
         "visitors": 7,
-        "views": 114
+        "views": 115
       }
     }
   }
