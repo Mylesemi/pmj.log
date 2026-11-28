@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-11-28T16:56:52.743107+00:00",
+  "updatedAt": "2026-11-28T22:49:36.566213+00:00",
   "sites": {
     "nadle": {
       "today": {
@@ -9,15 +9,15 @@
       },
       "days7": {
         "visitors": 4,
-        "views": 20
+        "views": 21
       },
       "days30": {
         "visitors": 4,
-        "views": 21
+        "views": 22
       },
       "all": {
         "visitors": 4,
-        "views": 21
+        "views": 22
       }
     },
     "taxis-web": {
@@ -117,15 +117,15 @@
       },
       "days7": {
         "visitors": 4,
-        "views": 11
+        "views": 12
       },
       "days30": {
         "visitors": 9,
-        "views": 23
+        "views": 24
       },
       "all": {
         "visitors": 9,
-        "views": 23
+        "views": 24
       }
     },
     "udongjeon": {
