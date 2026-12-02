@@ -12,6 +12,24 @@
   },
   "items": [
     {
+      "id": "daa-lab",
+      "title": "다아lab · 가족 공간 실험실",
+      "description": "아이들과 가족 작업실과 주말 정원을 3D로 꾸미고, 햇빛이 드는 자리와 걸어 다닐 길을 실험해요.",
+      "category": "lab",
+      "tags": [
+        "Three.js",
+        "3D 설계",
+        "햇빛",
+        "동선"
+      ],
+      "url": "https://daa-lab-brown.vercel.app/",
+      "repo": "https://github.com/Mylesemi/daa-lab",
+      "date": "2026-12-02",
+      "color": "#567151",
+      "icon": "palette",
+      "kind": "웹앱"
+    },
+    {
       "id": "gongsa-map",
       "title": "여기공사 · 전국 공사 지도",
       "description": "공개된 공사·개발 사업과 도로 통제 정보를 지도와 목록으로 확인해요.",
