@@ -1,23 +1,23 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-02T04:37:31.652718+00:00",
+  "updatedAt": "2026-12-03T05:10:44.756556+00:00",
   "sites": {
     "nadle": {
       "today": {
         "visitors": 0,
-        "views": 0
+        "views": 2
       },
       "days7": {
         "visitors": 4,
-        "views": 30
+        "views": 40
       },
       "days30": {
         "visitors": 4,
-        "views": 34
+        "views": 44
       },
       "all": {
         "visitors": 4,
-        "views": 34
+        "views": 44
       }
     },
     "taxis-web": {
@@ -58,20 +58,20 @@
     },
     "sigma": {
       "today": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 5
       },
       "days7": {
-        "visitors": 1,
-        "views": 4
+        "visitors": 2,
+        "views": 9
       },
       "days30": {
         "visitors": 5,
-        "views": 51
+        "views": 56
       },
       "all": {
         "visitors": 5,
-        "views": 51
+        "views": 56
       }
     },
     "character-adv": {
@@ -81,7 +81,7 @@
       },
       "days7": {
         "visitors": 2,
-        "views": 12
+        "views": 11
       },
       "days30": {
         "visitors": 50,
@@ -184,20 +184,20 @@
     },
     "pmj-log": {
       "today": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 1
       },
       "days7": {
-        "visitors": 4,
-        "views": 44
+        "visitors": 5,
+        "views": 48
       },
       "days30": {
         "visitors": 7,
-        "views": 122
+        "views": 127
       },
       "all": {
         "visitors": 7,
-        "views": 122
+        "views": 127
       }
     }
   }
