@@ -1,29 +1,29 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-04T14:59:39.693367+00:00",
+  "updatedAt": "2026-12-04T22:34:22.063413+00:00",
   "sites": {
     "nadle": {
       "today": {
         "visitors": 0,
-        "views": 8
+        "views": 0
       },
       "days7": {
-        "visitors": 4,
-        "views": 48
+        "visitors": 2,
+        "views": 31
       },
       "days30": {
         "visitors": 4,
-        "views": 52
+        "views": 53
       },
       "all": {
         "visitors": 4,
-        "views": 52
+        "views": 53
       }
     },
     "taxis-web": {
       "today": {
-        "visitors": 1,
-        "views": 1
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 1,
@@ -58,12 +58,12 @@
     },
     "sigma": {
       "today": {
-        "visitors": 3,
-        "views": 25
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
-        "visitors": 4,
-        "views": 35
+        "visitors": 3,
+        "views": 34
       },
       "days30": {
         "visitors": 7,
@@ -80,8 +80,8 @@
         "views": 0
       },
       "days7": {
-        "visitors": 2,
-        "views": 8
+        "visitors": 1,
+        "views": 5
       },
       "days30": {
         "visitors": 50,
@@ -116,8 +116,8 @@
         "views": 0
       },
       "days7": {
-        "visitors": 3,
-        "views": 11
+        "visitors": 1,
+        "views": 4
       },
       "days30": {
         "visitors": 9,
@@ -166,12 +166,12 @@
     },
     "land-scout": {
       "today": {
-        "visitors": 1,
-        "views": 1
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
-        "visitors": 2,
-        "views": 21
+        "visitors": 1,
+        "views": 20
       },
       "days30": {
         "visitors": 4,
@@ -184,20 +184,20 @@
     },
     "pmj-log": {
       "today": {
-        "visitors": 2,
-        "views": 3
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
-        "visitors": 6,
-        "views": 52
+        "visitors": 3,
+        "views": 18
       },
       "days30": {
         "visitors": 8,
-        "views": 132
+        "views": 133
       },
       "all": {
         "visitors": 8,
-        "views": 132
+        "views": 133
       }
     }
   }
