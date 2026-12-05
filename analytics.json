@@ -1,15 +1,15 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-05T14:27:36.044307+00:00",
+  "updatedAt": "2026-12-05T22:21:36.645066+00:00",
   "sites": {
     "nadle": {
       "today": {
         "visitors": 0,
-        "views": 1
+        "views": 0
       },
       "days7": {
         "visitors": 2,
-        "views": 32
+        "views": 27
       },
       "days30": {
         "visitors": 4,
@@ -58,8 +58,8 @@
     },
     "sigma": {
       "today": {
-        "visitors": 1,
-        "views": 6
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 3,
@@ -77,19 +77,19 @@
     "character-adv": {
       "today": {
         "visitors": 1,
-        "views": 23
+        "views": 4
       },
       "days7": {
         "visitors": 1,
-        "views": 28
+        "views": 34
       },
       "days30": {
         "visitors": 50,
-        "views": 160
+        "views": 170
       },
       "all": {
         "visitors": 50,
-        "views": 160
+        "views": 170
       }
     },
     "fam": {
@@ -112,20 +112,20 @@
     },
     "dodgepoop": {
       "today": {
-        "visitors": 1,
-        "views": 7
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 1,
-        "views": 11
+        "views": 9
       },
       "days30": {
         "visitors": 9,
-        "views": 35
+        "views": 36
       },
       "all": {
         "visitors": 9,
-        "views": 35
+        "views": 36
       }
     },
     "udongjeon": {
@@ -171,7 +171,7 @@
       },
       "days7": {
         "visitors": 1,
-        "views": 20
+        "views": 9
       },
       "days30": {
         "visitors": 4,
@@ -184,12 +184,12 @@
     },
     "pmj-log": {
       "today": {
-        "visitors": 1,
-        "views": 14
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 3,
-        "views": 32
+        "views": 30
       },
       "days30": {
         "visitors": 8,
