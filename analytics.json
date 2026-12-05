@@ -1,23 +1,23 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-05T04:26:31.077557+00:00",
+  "updatedAt": "2026-12-05T14:27:36.044307+00:00",
   "sites": {
     "nadle": {
       "today": {
         "visitors": 0,
-        "views": 0
+        "views": 1
       },
       "days7": {
         "visitors": 2,
-        "views": 31
+        "views": 32
       },
       "days30": {
         "visitors": 4,
-        "views": 53
+        "views": 54
       },
       "all": {
         "visitors": 4,
-        "views": 53
+        "views": 54
       }
     },
     "taxis-web": {
@@ -58,38 +58,38 @@
     },
     "sigma": {
       "today": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 6
       },
       "days7": {
         "visitors": 3,
-        "views": 34
+        "views": 40
       },
       "days30": {
         "visitors": 7,
-        "views": 82
+        "views": 88
       },
       "all": {
         "visitors": 7,
-        "views": 82
+        "views": 88
       }
     },
     "character-adv": {
       "today": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 23
       },
       "days7": {
         "visitors": 1,
-        "views": 5
+        "views": 28
       },
       "days30": {
         "visitors": 50,
-        "views": 137
+        "views": 160
       },
       "all": {
         "visitors": 50,
-        "views": 137
+        "views": 160
       }
     },
     "fam": {
@@ -112,20 +112,20 @@
     },
     "dodgepoop": {
       "today": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 7
       },
       "days7": {
         "visitors": 1,
-        "views": 4
+        "views": 11
       },
       "days30": {
         "visitors": 9,
-        "views": 28
+        "views": 35
       },
       "all": {
         "visitors": 9,
-        "views": 28
+        "views": 35
       }
     },
     "udongjeon": {
@@ -184,20 +184,20 @@
     },
     "pmj-log": {
       "today": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 14
       },
       "days7": {
         "visitors": 3,
-        "views": 18
+        "views": 32
       },
       "days30": {
         "visitors": 8,
-        "views": 133
+        "views": 147
       },
       "all": {
         "visitors": 8,
-        "views": 133
+        "views": 147
       }
     }
   }
