@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-06T04:00:04.364150+00:00",
+  "updatedAt": "2026-12-06T13:38:51.590749+00:00",
   "sites": {
     "nadle": {
       "today": {
@@ -77,19 +77,19 @@
     "character-adv": {
       "today": {
         "visitors": 1,
-        "views": 6
+        "views": 26
       },
       "days7": {
         "visitors": 1,
-        "views": 36
+        "views": 56
       },
       "days30": {
         "visitors": 50,
-        "views": 172
+        "views": 192
       },
       "all": {
         "visitors": 50,
-        "views": 172
+        "views": 192
       }
     },
     "fam": {
@@ -184,20 +184,20 @@
     },
     "pmj-log": {
       "today": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 3
       },
       "days7": {
         "visitors": 3,
-        "views": 30
+        "views": 33
       },
       "days30": {
         "visitors": 8,
-        "views": 147
+        "views": 150
       },
       "all": {
         "visitors": 8,
-        "views": 147
+        "views": 150
       }
     }
   }
