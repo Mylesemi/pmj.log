@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-10T06:55:50.720019+00:00",
+  "updatedAt": "2026-12-11T00:18:33.657698+00:00",
   "sites": {
     "nadle": {
       "today": {
@@ -8,8 +8,8 @@
         "views": 0
       },
       "days7": {
-        "visitors": 1,
-        "views": 11
+        "visitors": 0,
+        "views": 2
       },
       "days30": {
         "visitors": 4,
@@ -26,8 +26,8 @@
         "views": 0
       },
       "days7": {
-        "visitors": 1,
-        "views": 1
+        "visitors": 0,
+        "views": 0
       },
       "days30": {
         "visitors": 1,
@@ -62,8 +62,8 @@
         "views": 0
       },
       "days7": {
-        "visitors": 3,
-        "views": 31
+        "visitors": 1,
+        "views": 6
       },
       "days30": {
         "visitors": 7,
@@ -170,8 +170,8 @@
         "views": 0
       },
       "days7": {
-        "visitors": 1,
-        "views": 1
+        "visitors": 0,
+        "views": 0
       },
       "days30": {
         "visitors": 4,
@@ -188,8 +188,8 @@
         "views": 0
       },
       "days7": {
-        "visitors": 2,
-        "views": 23
+        "visitors": 1,
+        "views": 19
       },
       "days30": {
         "visitors": 8,
