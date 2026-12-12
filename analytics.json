@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-12T08:49:02.738093+00:00",
+  "updatedAt": "2026-12-12T22:08:31.319240+00:00",
   "sites": {
     "nadle": {
       "today": {
@@ -8,16 +8,16 @@
         "views": 0
       },
       "days7": {
-        "visitors": 0,
-        "views": 1
+        "visitors": 2,
+        "views": 9
       },
       "days30": {
         "visitors": 4,
-        "views": 55
+        "views": 63
       },
       "all": {
         "visitors": 4,
-        "views": 55
+        "views": 63
       }
     },
     "taxis-web": {
@@ -58,38 +58,38 @@
     },
     "sigma": {
       "today": {
-        "visitors": 0,
-        "views": 0
-      },
-      "days7": {
-        "visitors": 0,
-        "views": 0
-      },
-      "days30": {
-        "visitors": 7,
-        "views": 88
-      },
-      "all": {
-        "visitors": 7,
-        "views": 88
-      }
-    },
-    "character-adv": {
-      "today": {
         "visitors": 1,
         "views": 1
       },
       "days7": {
         "visitors": 1,
-        "views": 38
+        "views": 1
+      },
+      "days30": {
+        "visitors": 8,
+        "views": 89
+      },
+      "all": {
+        "visitors": 8,
+        "views": 89
+      }
+    },
+    "character-adv": {
+      "today": {
+        "visitors": 1,
+        "views": 2
+      },
+      "days7": {
+        "visitors": 2,
+        "views": 23
       },
       "days30": {
         "visitors": 50,
-        "views": 204
+        "views": 216
       },
       "all": {
         "visitors": 50,
-        "views": 204
+        "views": 216
       }
     },
     "fam": {
@@ -164,6 +164,24 @@
         "views": 0
       }
     },
+    "gongsa-map": {
+      "today": {
+        "visitors": 0,
+        "views": 0
+      },
+      "days7": {
+        "visitors": 0,
+        "views": 0
+      },
+      "days30": {
+        "visitors": 0,
+        "views": 0
+      },
+      "all": {
+        "visitors": 0,
+        "views": 0
+      }
+    },
     "land-scout": {
       "today": {
         "visitors": 0,
@@ -185,19 +203,19 @@
     "pmj-log": {
       "today": {
         "visitors": 1,
-        "views": 1
+        "views": 2
       },
       "days7": {
         "visitors": 1,
-        "views": 7
+        "views": 9
       },
       "days30": {
         "visitors": 8,
-        "views": 154
+        "views": 159
       },
       "all": {
         "visitors": 8,
-        "views": 154
+        "views": 159
       }
     }
   }
