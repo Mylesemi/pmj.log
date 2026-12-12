@@ -38,6 +38,10 @@
       "host": "6cc-web.vercel.app"
     },
     {
+      "id": "gongsa-map",
+      "host": "gongsa-map.vercel.app"
+    },
+    {
       "id": "land-scout",
       "host": "mylesemi.github.io",
       "pathPrefix": "/land-scout/"
