@@ -1,23 +1,23 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-12T22:08:31.319240+00:00",
+  "updatedAt": "2026-12-13T01:16:09.461412+00:00",
   "sites": {
     "nadle": {
       "today": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 1
       },
       "days7": {
         "visitors": 2,
-        "views": 9
+        "views": 10
       },
       "days30": {
         "visitors": 4,
-        "views": 63
+        "views": 64
       },
       "all": {
         "visitors": 4,
-        "views": 63
+        "views": 64
       }
     },
     "taxis-web": {
