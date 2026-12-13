@@ -1,23 +1,23 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-13T01:16:09.461412+00:00",
+  "updatedAt": "2026-12-13T14:33:52.705390+00:00",
   "sites": {
     "nadle": {
       "today": {
-        "visitors": 1,
-        "views": 1
+        "visitors": 2,
+        "views": 9
       },
       "days7": {
         "visitors": 2,
-        "views": 10
+        "views": 18
       },
       "days30": {
         "visitors": 4,
-        "views": 64
+        "views": 72
       },
       "all": {
         "visitors": 4,
-        "views": 64
+        "views": 72
       }
     },
     "taxis-web": {
@@ -77,37 +77,37 @@
     "character-adv": {
       "today": {
         "visitors": 1,
-        "views": 2
+        "views": 6
       },
       "days7": {
         "visitors": 2,
-        "views": 23
+        "views": 27
       },
       "days30": {
         "visitors": 50,
-        "views": 216
+        "views": 220
       },
       "all": {
         "visitors": 50,
-        "views": 216
+        "views": 220
       }
     },
     "fam": {
       "today": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 1
       },
       "days7": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 1
       },
       "days30": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 1
       },
       "all": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 1
       }
     },
     "dodgepoop": {
@@ -203,19 +203,19 @@
     "pmj-log": {
       "today": {
         "visitors": 1,
-        "views": 2
+        "views": 4
       },
       "days7": {
         "visitors": 1,
-        "views": 9
+        "views": 11
       },
       "days30": {
         "visitors": 8,
-        "views": 159
+        "views": 161
       },
       "all": {
         "visitors": 8,
-        "views": 159
+        "views": 161
       }
     }
   }
