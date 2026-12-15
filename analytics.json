@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-14T05:43:35.253983+00:00",
+  "updatedAt": "2026-12-15T02:04:07.947714+00:00",
   "sites": {
     "nadle": {
       "today": {
@@ -9,15 +9,15 @@
       },
       "days7": {
         "visitors": 2,
-        "views": 21
+        "views": 24
       },
       "days30": {
         "visitors": 4,
-        "views": 76
+        "views": 79
       },
       "all": {
         "visitors": 4,
-        "views": 76
+        "views": 79
       }
     },
     "taxis-web": {
@@ -80,16 +80,16 @@
         "views": 0
       },
       "days7": {
-        "visitors": 2,
-        "views": 25
+        "visitors": 3,
+        "views": 33
       },
       "days30": {
         "visitors": 50,
-        "views": 222
+        "views": 230
       },
       "all": {
         "visitors": 50,
-        "views": 222
+        "views": 230
       }
     },
     "fam": {
@@ -116,16 +116,16 @@
         "views": 0
       },
       "days7": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 1
       },
       "days30": {
-        "visitors": 9,
-        "views": 36
+        "visitors": 8,
+        "views": 34
       },
       "all": {
-        "visitors": 9,
-        "views": 36
+        "visitors": 10,
+        "views": 37
       }
     },
     "udongjeon": {
@@ -192,8 +192,8 @@
         "views": 0
       },
       "days30": {
-        "visitors": 4,
-        "views": 35
+        "visitors": 3,
+        "views": 25
       },
       "all": {
         "visitors": 4,
@@ -210,8 +210,8 @@
         "views": 9
       },
       "days30": {
-        "visitors": 8,
-        "views": 160
+        "visitors": 7,
+        "views": 138
       },
       "all": {
         "visitors": 8,
