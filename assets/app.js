@@ -421,7 +421,7 @@
       const data = await res.json();
       $('#loading').hidden = true;
       setCategories(Array.isArray(data.categories) && data.categories.length ? data.categories : DEFAULT_CATEGORIES);
-      items = (data.items || []).filter((i) => i && i.title && i.url);
+      items = (data.items || []).filter((i) => i && i.title && (VIEW === 'cards' || (i.url && !isGitHub(i.url))));
       renderProfile(data.profile);
       const updated = items.map((i) => i.date || '').sort().pop();
       if (updated) $('#updated').textContent = `마지막 업데이트 ${updated.replaceAll('-', '.')}`;
