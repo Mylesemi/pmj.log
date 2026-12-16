@@ -6,7 +6,6 @@
       "생각의 확장, 경험의 축적."
     ],
     "tagline": "호기심에서 출발한 아이디어를 도구와 실험으로 만들어 가는 개인의 공간입니다.",
-    "github": "https://github.com/Mylesemi",
     "email": "",
     "links": []
   },
@@ -23,7 +22,6 @@
         "동선"
       ],
       "url": "https://daa-lab-brown.vercel.app/",
-      "repo": "https://github.com/Mylesemi/daa-lab",
       "date": "2026-12-02",
       "color": "#567151",
       "icon": "palette",
@@ -41,7 +39,6 @@
         "지도"
       ],
       "url": "https://gongsa-map.vercel.app/",
-      "repo": "https://github.com/Mylesemi/gongsa-map",
       "date": "2026-11-17",
       "color": "#ea580c",
       "icon": "map",
@@ -59,7 +56,6 @@
         "지도"
       ],
       "url": "https://mylesemi.github.io/land-scout/",
-      "repo": "https://github.com/Mylesemi/land-scout",
       "date": "2026-11-15",
       "color": "#0e7490",
       "icon": "map",
@@ -94,7 +90,6 @@
         "React"
       ],
       "url": "https://mylesemi.github.io/taxis/",
-      "repo": "https://github.com/Mylesemi/taxis",
       "date": "2026-10-23",
       "color": "#1d4ed8",
       "icon": "calculator",
@@ -134,7 +129,6 @@
         "Next.js"
       ],
       "url": "https://sigma-phi-eight.vercel.app/",
-      "repo": "https://github.com/Mylesemi/sigma",
       "date": "2026-10-23",
       "color": "#7c3aed",
       "icon": "chart",
@@ -183,7 +177,6 @@
         "Python",
         "용량 정리"
       ],
-      "url": "https://github.com/Mylesemi/dedu",
       "date": "2026-10-23",
       "color": "#64748b",
       "icon": "images",
@@ -248,7 +241,6 @@
         "가족"
       ],
       "url": "https://mylesemi.github.io/movi/",
-      "repo": "https://github.com/Mylesemi/movi",
       "icon": "gamepad",
       "kind": "프로토타입"
     },

@@ -63,7 +63,6 @@
   let items = [];
   let analytics = null;
   let analyticsRequest = null;
-  let visitorUpdateTimer = null;
   let activeVisitorId = null;
   let visitorRequestNumber = 0;
   const fmt = (n) => new Intl.NumberFormat('ko-KR').format(n);
@@ -100,9 +99,8 @@
     $('#hero-title').innerHTML = lines.map((l, i) => `<span${i ? ' class="accent"' : ''}>${esc(l)}</span>`).join('');
     $('#hero-tagline').textContent = profile.tagline || '';
     const links = [];
-    if (IS_OWNER && profile.github) links.push(`<a href="${esc(profile.github)}" target="_blank" rel="noopener">GitHub${ICONS.arrow}</a>`);
     if (profile.email) links.push(`<a href="mailto:${esc(profile.email)}">${esc(profile.email)}${ICONS.arrow}</a>`);
-    (profile.links || []).filter((l) => IS_OWNER || !isGitHub(l.url)).forEach((l) => links.push(`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}${ICONS.arrow}</a>`));
+    (profile.links || []).filter((l) => !isGitHub(l.url)).forEach((l) => links.push(`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}${ICONS.arrow}</a>`));
     $('#profile-links').innerHTML = links.join('');
   }
 
@@ -173,11 +171,11 @@
     // 항목별 color가 있으면 그 색으로, 없으면 카테고리 색으로 카드를 칠한다
     const color = /^#[0-9a-f]{3,8}$/i.test(item.color || '') ? ` style="--c:${item.color}"` : '';
     const tags = (item.tags || []).map((t) => `<span>#${esc(t)}</span>`).join('');
-    const stats = IS_OWNER && ['tool','life','education','finance','game','lab'].includes(item.category) && /^https?:/.test(item.url) && !item.url.includes('github.com/')
+    const url = isGitHub(item.url) ? '' : item.url;
+    const stats = IS_OWNER && ['tool','life','education','finance','game','lab'].includes(item.category) && /^https?:/.test(url || '')
       ? `<div class="visitor-stat" aria-label="최근 30일 방문 통계"><span data-visitor-count="${esc(item.id)}">${visitorSummary(item.id)}</span><button class="visitor-query-btn" type="button" data-visitor-id="${esc(item.id)}" aria-label="${esc(item.title)} 방문자 수 조회" aria-haspopup="dialog" aria-controls="visitor-dialog">방문자 수 조회</button></div>` : '';
-    const repo = IS_OWNER && item.repo ? `<a class="card-link sub" href="${esc(item.repo)}" target="_blank" rel="noopener">${ICONS.code}소스코드</a>` : '';
     // 추가 링크 (예: 오프라인 버전, 다운로드)
-    const extra = (item.links || []).filter((l) => IS_OWNER || !isGitHub(l.url)).map((l) => `<a class="card-link sub" href="${esc(l.url)}"${linkAttrs(l.url)}>${esc(l.label)}${ICONS.arrow}</a>`).join('');
+    const extra = (item.links || []).filter((l) => !isGitHub(l.url)).map((l) => `<a class="card-link sub" href="${esc(l.url)}"${linkAttrs(l.url)}>${esc(l.label)}${ICONS.arrow}</a>`).join('');
     return `
       <article class="card" data-cat="${esc(item.category)}"${color}>
         <div class="card-head">
@@ -187,13 +185,13 @@
             <time class="card-date" datetime="${esc(item.date || '')}">${esc((item.date || '').replaceAll('-', '.'))}</time>
           </span>
         </div>
-        <h3 class="card-title"><a href="${esc(item.url)}"${linkAttrs(item.url)}>${esc(item.title)}</a></h3>
+        <h3 class="card-title">${url ? `<a href="${esc(url)}"${linkAttrs(url)}>${esc(item.title)}</a>` : esc(item.title)}</h3>
         ${item.description ? `<p class="card-desc">${esc(item.description)}</p>` : ''}
         ${tags ? `<div class="card-tags">${tags}</div>` : ''}
         ${stats}
         <div class="card-foot">
-          <span class="card-link">열기${ICONS.arrow}</span>
-          ${extra}${repo}
+          ${url ? `<span class="card-link">열기${ICONS.arrow}</span>` : '' }
+          ${extra}
         </div>
       </article>`;
   }
@@ -269,17 +267,12 @@
   }
 
   const publishedAnalytics = 'analytics.json';
-  const repositoryAnalytics = 'https://api.github.com/repos/Mylesemi/pmj.log/contents/analytics.json?ref=main';
   const analyticsTime = (data) => Date.parse(data?.updatedAt) || 0;
 
   async function readAnalytics(url) {
     const response = await fetch(url, { cache: 'no-store', signal: AbortSignal.timeout(8000) });
     if (!response.ok) throw new Error(`Visitor statistics HTTP ${response.status}`);
-    const payload = await response.json();
-    // GitHub's Contents API returns a base64-encoded file by default.
-    const data = payload?.encoding === 'base64'
-      ? JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(payload.content), (char) => char.charCodeAt(0))))
-      : payload;
+    const data = await response.json();
     if (data?.status !== 'ok' || !analyticsTime(data) || !data.sites || typeof data.sites !== 'object' || Array.isArray(data.sites)) {
       throw new Error('Invalid visitor statistics');
     }
@@ -293,7 +286,7 @@
 
   function refreshAnalytics() {
     if (!analyticsRequest) {
-      analyticsRequest = readAnalytics(`${repositoryAnalytics}&t=${Date.now()}`)
+      analyticsRequest = readAnalytics(`${publishedAnalytics}?t=${Date.now()}`)
         .finally(() => { analyticsRequest = null; });
     }
     return analyticsRequest;
@@ -352,30 +345,6 @@
     }
   }
 
-  function watchForNewAnalytics() {
-    clearTimeout(visitorUpdateTimer);
-    const request = visitorRequestNumber;
-    const baseline = analyticsTime(analytics);
-    const deadline = Date.now() + 3 * 60 * 1000;
-
-    async function check() {
-      if (request !== visitorRequestNumber) return;
-      try {
-        await refreshAnalytics().catch(() => readAnalytics(publishedAnalytics));
-      } catch (err) {
-        // A temporary read failure can recover on the next check.
-      }
-      if (request !== visitorRequestNumber) return;
-      if (analyticsTime(analytics) > baseline) {
-        renderVisitorDetails(activeVisitorId);
-      } else if (Date.now() < deadline) {
-        visitorUpdateTimer = setTimeout(check, 10000);
-      }
-    }
-
-    visitorUpdateTimer = setTimeout(check, 10000);
-  }
-
   function update() {
     renderTabs();
     renderChips();
@@ -399,10 +368,8 @@
       queryVisitors(button.dataset.visitorId);
     });
     $('#visitor-refresh')?.addEventListener('click', () => queryVisitors(activeVisitorId));
-    $('#visitor-run-workflow')?.addEventListener('click', watchForNewAnalytics);
     $('#visitor-dialog')?.addEventListener('close', () => {
       visitorRequestNumber++;
-      clearTimeout(visitorUpdateTimer);
       const button = [...document.querySelectorAll('[data-visitor-id]')].find((el) => el.dataset.visitorId === activeVisitorId);
       button?.focus({ preventScroll: true });
     });
