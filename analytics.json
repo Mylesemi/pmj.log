@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-17T08:33:55.289880+00:00",
+  "updatedAt": "2026-12-17T15:52:02.412464+00:00",
   "sites": {
     "nadle": {
       "today": {
@@ -81,7 +81,7 @@
       },
       "days7": {
         "visitors": 3,
-        "views": 33
+        "views": 27
       },
       "days30": {
         "visitors": 50,
@@ -166,8 +166,8 @@
     },
     "gongsa-map": {
       "today": {
-        "visitors": 1,
-        "views": 1
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 1,
@@ -202,12 +202,12 @@
     },
     "pmj-log": {
       "today": {
-        "visitors": 1,
-        "views": 1
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 2,
-        "views": 14
+        "views": 13
       },
       "days30": {
         "visitors": 8,
