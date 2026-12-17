@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-17T01:26:50.529460+00:00",
+  "updatedAt": "2026-12-17T08:33:55.289880+00:00",
   "sites": {
     "nadle": {
       "today": {
@@ -166,20 +166,20 @@
     },
     "gongsa-map": {
       "today": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 1
       },
       "days7": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 1
       },
       "days30": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 1
       },
       "all": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 1
       }
     },
     "land-scout": {
@@ -202,20 +202,20 @@
     },
     "pmj-log": {
       "today": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 1
       },
       "days7": {
         "visitors": 2,
-        "views": 13
+        "views": 14
       },
       "days30": {
         "visitors": 8,
-        "views": 136
+        "views": 137
       },
       "all": {
         "visitors": 9,
-        "views": 165
+        "views": 166
       }
     }
   }
