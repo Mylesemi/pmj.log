@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-18T13:59:07.390362+00:00",
+  "updatedAt": "2026-12-18T18:59:45.444493+00:00",
   "sites": {
     "nadle": {
       "today": {
@@ -9,7 +9,7 @@
       },
       "days7": {
         "visitors": 2,
-        "views": 26
+        "views": 18
       },
       "days30": {
         "visitors": 4,
@@ -81,7 +81,7 @@
       },
       "days7": {
         "visitors": 3,
-        "views": 27
+        "views": 16
       },
       "days30": {
         "visitors": 50,
@@ -207,7 +207,7 @@
       },
       "days7": {
         "visitors": 2,
-        "views": 14
+        "views": 10
       },
       "days30": {
         "visitors": 8,
