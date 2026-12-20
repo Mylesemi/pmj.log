@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-20T06:32:54.730522+00:00",
+  "updatedAt": "2026-12-20T13:29:51.136391+00:00",
   "sites": {
     "nadle": {
       "today": {
@@ -112,20 +112,20 @@
     },
     "dodgepoop": {
       "today": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 7
       },
       "days7": {
         "visitors": 1,
-        "views": 1
+        "views": 8
       },
       "days30": {
         "visitors": 6,
-        "views": 29
+        "views": 36
       },
       "all": {
         "visitors": 10,
-        "views": 37
+        "views": 44
       }
     },
     "udongjeon": {
@@ -203,19 +203,19 @@
     "pmj-log": {
       "today": {
         "visitors": 1,
-        "views": 5
+        "views": 6
       },
       "days7": {
         "visitors": 2,
-        "views": 15
+        "views": 16
       },
       "days30": {
         "visitors": 8,
-        "views": 146
+        "views": 147
       },
       "all": {
         "visitors": 9,
-        "views": 176
+        "views": 177
       }
     }
   }
