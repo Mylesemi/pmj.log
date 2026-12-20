@@ -1,19 +1,19 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-20T13:29:51.136391+00:00",
+  "updatedAt": "2026-12-20T18:33:47.009898+00:00",
   "sites": {
     "nadle": {
       "today": {
         "visitors": 0,
-        "views": 1
+        "views": 0
       },
       "days7": {
-        "visitors": 2,
-        "views": 8
+        "visitors": 1,
+        "views": 5
       },
       "days30": {
         "visitors": 4,
-        "views": 84
+        "views": 83
       },
       "all": {
         "visitors": 4,
@@ -66,8 +66,8 @@
         "views": 0
       },
       "days30": {
-        "visitors": 6,
-        "views": 48
+        "visitors": 5,
+        "views": 47
       },
       "all": {
         "visitors": 8,
@@ -76,12 +76,12 @@
     },
     "character-adv": {
       "today": {
-        "visitors": 1,
-        "views": 7
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
-        "visitors": 3,
-        "views": 18
+        "visitors": 1,
+        "views": 10
       },
       "days30": {
         "visitors": 50,
@@ -112,20 +112,20 @@
     },
     "dodgepoop": {
       "today": {
-        "visitors": 1,
-        "views": 7
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 1,
-        "views": 8
+        "views": 10
       },
       "days30": {
         "visitors": 6,
-        "views": 36
+        "views": 39
       },
       "all": {
         "visitors": 10,
-        "views": 44
+        "views": 47
       }
     },
     "udongjeon": {
@@ -184,8 +184,8 @@
     },
     "land-scout": {
       "today": {
-        "visitors": 1,
-        "views": 1
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 1,
@@ -202,12 +202,12 @@
     },
     "pmj-log": {
       "today": {
-        "visitors": 1,
-        "views": 6
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 2,
-        "views": 16
+        "views": 17
       },
       "days30": {
         "visitors": 8,
@@ -215,7 +215,7 @@
       },
       "all": {
         "visitors": 9,
-        "views": 177
+        "views": 178
       }
     }
   }
