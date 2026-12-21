@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-20T22:31:39.551250+00:00",
+  "updatedAt": "2026-12-21T02:17:37.409401+00:00",
   "sites": {
     "nadle": {
       "today": {
@@ -113,19 +113,19 @@
     "dodgepoop": {
       "today": {
         "visitors": 0,
-        "views": 2
+        "views": 4
       },
       "days7": {
         "visitors": 1,
-        "views": 12
+        "views": 14
       },
       "days30": {
         "visitors": 6,
-        "views": 41
+        "views": 43
       },
       "all": {
         "visitors": 10,
-        "views": 49
+        "views": 51
       }
     },
     "udongjeon": {
