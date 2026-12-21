@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-21T10:48:50.661246+00:00",
+  "updatedAt": "2026-12-21T20:17:54.121793+00:00",
   "sites": {
     "nadle": {
       "today": {
@@ -9,7 +9,7 @@
       },
       "days7": {
         "visitors": 1,
-        "views": 5
+        "views": 3
       },
       "days30": {
         "visitors": 4,
@@ -48,8 +48,8 @@
         "views": 0
       },
       "days30": {
-        "visitors": 4,
-        "views": 34
+        "visitors": 3,
+        "views": 13
       },
       "all": {
         "visitors": 4,
@@ -84,8 +84,8 @@
         "views": 10
       },
       "days30": {
-        "visitors": 50,
-        "views": 240
+        "visitors": 8,
+        "views": 131
       },
       "all": {
         "visitors": 50,
@@ -112,20 +112,20 @@
     },
     "dodgepoop": {
       "today": {
-        "visitors": 1,
-        "views": 14
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 1,
-        "views": 24
+        "views": 25
       },
       "days30": {
-        "visitors": 6,
-        "views": 53
+        "visitors": 5,
+        "views": 50
       },
       "all": {
         "visitors": 10,
-        "views": 61
+        "views": 62
       }
     },
     "udongjeon": {
@@ -184,34 +184,34 @@
     },
     "land-scout": {
       "today": {
-        "visitors": 2,
-        "views": 18
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 2,
-        "views": 19
+        "views": 22
       },
       "days30": {
         "visitors": 3,
-        "views": 40
+        "views": 43
       },
       "all": {
         "visitors": 5,
-        "views": 54
+        "views": 57
       }
     },
     "pmj-log": {
       "today": {
-        "visitors": 1,
-        "views": 2
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
-        "visitors": 2,
-        "views": 19
+        "visitors": 1,
+        "views": 15
       },
       "days30": {
-        "visitors": 8,
-        "views": 149
+        "visitors": 7,
+        "views": 123
       },
       "all": {
         "visitors": 9,
