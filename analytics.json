@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-24T06:19:42.284491+00:00",
+  "updatedAt": "2026-12-24T14:54:12.804676+00:00",
   "sites": {
     "nadle": {
       "today": {
@@ -77,19 +77,19 @@
     "character-adv": {
       "today": {
         "visitors": 2,
-        "views": 8
+        "views": 12
       },
       "days7": {
         "visitors": 3,
-        "views": 18
+        "views": 22
       },
       "days30": {
         "visitors": 6,
-        "views": 131
+        "views": 135
       },
       "all": {
         "visitors": 50,
-        "views": 248
+        "views": 252
       }
     },
     "fam": {
@@ -185,19 +185,19 @@
     "land-scout": {
       "today": {
         "visitors": 1,
-        "views": 3
+        "views": 7
       },
       "days7": {
         "visitors": 2,
-        "views": 49
+        "views": 53
       },
       "days30": {
         "visitors": 3,
-        "views": 70
+        "views": 74
       },
       "all": {
         "visitors": 5,
-        "views": 84
+        "views": 88
       }
     },
     "pmj-log": {
