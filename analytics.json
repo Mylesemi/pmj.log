@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-24T14:54:12.804676+00:00",
+  "updatedAt": "2026-12-24T20:41:59.708320+00:00",
   "sites": {
     "nadle": {
       "today": {
@@ -13,7 +13,7 @@
       },
       "days30": {
         "visitors": 4,
-        "views": 83
+        "views": 80
       },
       "all": {
         "visitors": 4,
@@ -48,8 +48,8 @@
         "views": 0
       },
       "days30": {
-        "visitors": 3,
-        "views": 9
+        "visitors": 0,
+        "views": 0
       },
       "all": {
         "visitors": 4,
@@ -67,7 +67,7 @@
       },
       "days30": {
         "visitors": 5,
-        "views": 46
+        "views": 42
       },
       "all": {
         "visitors": 8,
@@ -76,8 +76,8 @@
     },
     "character-adv": {
       "today": {
-        "visitors": 2,
-        "views": 12
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 3,
@@ -85,7 +85,7 @@
       },
       "days30": {
         "visitors": 6,
-        "views": 135
+        "views": 127
       },
       "all": {
         "visitors": 50,
@@ -120,8 +120,8 @@
         "views": 30
       },
       "days30": {
-        "visitors": 5,
-        "views": 55
+        "visitors": 4,
+        "views": 53
       },
       "all": {
         "visitors": 10,
@@ -184,20 +184,20 @@
     },
     "land-scout": {
       "today": {
-        "visitors": 1,
-        "views": 7
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 2,
-        "views": 53
+        "views": 56
       },
       "days30": {
         "visitors": 3,
-        "views": 74
+        "views": 77
       },
       "all": {
         "visitors": 5,
-        "views": 88
+        "views": 91
       }
     },
     "pmj-log": {
@@ -211,7 +211,7 @@
       },
       "days30": {
         "visitors": 7,
-        "views": 119
+        "views": 102
       },
       "all": {
         "visitors": 9,
