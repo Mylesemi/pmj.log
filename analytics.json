@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-26T16:29:29.187095+00:00",
+  "updatedAt": "2026-12-26T20:57:10.734919+00:00",
   "sites": {
     "nadle": {
       "today": {
@@ -184,38 +184,38 @@
     },
     "land-scout": {
       "today": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 1
       },
       "days7": {
         "visitors": 2,
-        "views": 57
+        "views": 58
       },
       "days30": {
         "visitors": 3,
-        "views": 79
+        "views": 80
       },
       "all": {
         "visitors": 5,
-        "views": 93
+        "views": 94
       }
     },
     "pmj-log": {
       "today": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 1
       },
       "days7": {
         "visitors": 3,
-        "views": 38
+        "views": 39
       },
       "days30": {
         "visitors": 9,
-        "views": 136
+        "views": 137
       },
       "all": {
         "visitors": 11,
-        "views": 216
+        "views": 217
       }
     }
   }
