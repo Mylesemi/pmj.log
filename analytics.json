@@ -1,23 +1,23 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-26T02:23:58.427047+00:00",
+  "updatedAt": "2026-12-26T10:14:24.951775+00:00",
   "sites": {
     "nadle": {
       "today": {
         "visitors": 0,
-        "views": 0
+        "views": 1
       },
       "days7": {
         "visitors": 0,
-        "views": 1
+        "views": 2
       },
       "days30": {
         "visitors": 4,
-        "views": 80
+        "views": 81
       },
       "all": {
         "visitors": 4,
-        "views": 84
+        "views": 85
       }
     },
     "taxis-web": {
@@ -76,20 +76,20 @@
     },
     "character-adv": {
       "today": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 2
       },
       "days7": {
-        "visitors": 3,
-        "views": 23
+        "visitors": 4,
+        "views": 25
       },
       "days30": {
-        "visitors": 6,
-        "views": 130
+        "visitors": 7,
+        "views": 132
       },
       "all": {
-        "visitors": 50,
-        "views": 256
+        "visitors": 51,
+        "views": 258
       }
     },
     "fam": {
@@ -112,38 +112,38 @@
     },
     "dodgepoop": {
       "today": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 1
       },
       "days7": {
-        "visitors": 2,
-        "views": 34
+        "visitors": 3,
+        "views": 35
       },
       "days30": {
-        "visitors": 4,
-        "views": 57
+        "visitors": 5,
+        "views": 58
       },
       "all": {
-        "visitors": 10,
-        "views": 71
+        "visitors": 11,
+        "views": 72
       }
     },
     "udongjeon": {
       "today": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 1
       },
       "days7": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 1
       },
       "days30": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 1
       },
       "all": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 1
       }
     },
     "6cc": {
@@ -202,20 +202,20 @@
     },
     "pmj-log": {
       "today": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 2,
+        "views": 6
       },
       "days7": {
-        "visitors": 2,
-        "views": 36
+        "visitors": 3,
+        "views": 42
       },
       "days30": {
-        "visitors": 8,
-        "views": 128
+        "visitors": 9,
+        "views": 134
       },
       "all": {
-        "visitors": 10,
-        "views": 207
+        "visitors": 11,
+        "views": 213
       }
     }
   }
