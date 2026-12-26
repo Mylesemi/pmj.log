@@ -1,15 +1,15 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-26T10:14:24.951775+00:00",
+  "updatedAt": "2026-12-26T16:29:29.187095+00:00",
   "sites": {
     "nadle": {
       "today": {
         "visitors": 0,
-        "views": 1
+        "views": 0
       },
       "days7": {
         "visitors": 0,
-        "views": 2
+        "views": 1
       },
       "days30": {
         "visitors": 4,
@@ -76,16 +76,16 @@
     },
     "character-adv": {
       "today": {
-        "visitors": 1,
-        "views": 2
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 4,
-        "views": 25
+        "views": 18
       },
       "days30": {
         "visitors": 7,
-        "views": 132
+        "views": 129
       },
       "all": {
         "visitors": 51,
@@ -112,16 +112,16 @@
     },
     "dodgepoop": {
       "today": {
-        "visitors": 1,
-        "views": 1
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 3,
-        "views": 35
+        "views": 25
       },
       "days30": {
         "visitors": 5,
-        "views": 58
+        "views": 55
       },
       "all": {
         "visitors": 11,
@@ -130,8 +130,8 @@
     },
     "udongjeon": {
       "today": {
-        "visitors": 1,
-        "views": 1
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 1,
@@ -189,7 +189,7 @@
       },
       "days7": {
         "visitors": 2,
-        "views": 58
+        "views": 57
       },
       "days30": {
         "visitors": 3,
@@ -202,20 +202,20 @@
     },
     "pmj-log": {
       "today": {
-        "visitors": 2,
-        "views": 6
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 3,
-        "views": 42
+        "views": 38
       },
       "days30": {
         "visitors": 9,
-        "views": 134
+        "views": 136
       },
       "all": {
         "visitors": 11,
-        "views": 213
+        "views": 216
       }
     }
   }
