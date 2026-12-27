@@ -59,7 +59,38 @@
   const isExternal = (url) => /^https?:\/\//i.test(url || '');
   const hash = (s) => [...String(s)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 
-  const state = { cat: 'all', tag: '', q: '', sort: 'date' };
+  // Personal frequency, stored only in this browser; never use aggregate visitor analytics.
+  const VISIT_KEY = 'pmj.log.personal-service-visits.v1';
+  const DEFAULT_SORT = VIEW === 'cards' ? 'visits' : 'date';
+  function readVisits() {
+    const counts = Object.create(null);
+    try {
+      const raw = JSON.parse(localStorage.getItem(VISIT_KEY) || '{}');
+      if (raw && typeof raw === 'object' && !Array.isArray(raw)) {
+        for (const [id, count] of Object.entries(raw)) {
+          if (Number.isSafeInteger(count) && count > 0) counts[id] = count;
+        }
+      }
+    } catch (err) { /* private browsing / unavailable storage */ }
+    return counts;
+  }
+  let personalVisits = VIEW === 'cards' ? readVisits() : Object.create(null);
+  function recordVisit(id) {
+    if (VIEW !== 'cards' || !items.some((item) => item.id === id && item.url && !isGitHub(item.url))) return;
+    try {
+      const counts = Object.assign(Object.create(null), personalVisits, readVisits());
+      counts[id] = Math.min(Number.MAX_SAFE_INTEGER, Math.max(counts[id] || 0, personalVisits[id] || 0) + 1);
+      personalVisits = counts;
+      localStorage.setItem(VISIT_KEY, JSON.stringify(counts));
+    } catch (err) {
+      // A blocked persistence API must not prevent opening the service.
+      personalVisits[id] = Math.min(Number.MAX_SAFE_INTEGER, personalVisits[id] || 1);
+    }
+  }
+  function compareDates(a, b) {
+    return (b.date || '').localeCompare(a.date || '');
+  }
+  const state = { cat: 'all', tag: '', q: '', sort: DEFAULT_SORT };
   let items = [];
   let analytics = null;
   let analyticsRequest = null;
@@ -79,14 +110,15 @@
     state.cat = CATEGORIES.some((c) => c.key === p.get('cat')) ? p.get('cat') : 'all';
     state.tag = p.get('tag') || '';
     state.q = p.get('q') || '';
-    state.sort = p.get('sort') === 'title' ? 'title' : 'date';
+    const sort = p.get('sort');
+    state.sort = sort === 'title' || sort === 'date' || (VIEW === 'cards' && sort === 'visits') ? sort : DEFAULT_SORT;
   }
   function writeHash() {
     const p = new URLSearchParams();
     if (state.cat !== 'all') p.set('cat', state.cat);
     if (state.tag) p.set('tag', state.tag);
     if (state.q) p.set('q', state.q);
-    if (state.sort !== 'date') p.set('sort', state.sort);
+    if (state.sort !== DEFAULT_SORT) p.set('sort', state.sort);
     const h = p.toString();
     history.replaceState(null, '', h ? '#' + h : location.pathname + location.search);
   }
@@ -185,7 +217,7 @@
             <time class="card-date" datetime="${esc(item.date || '')}">${esc((item.date || '').replaceAll('-', '.'))}</time>
           </span>
         </div>
-        <h3 class="card-title">${url ? `<a href="${esc(url)}"${linkAttrs(url)}>${esc(item.title)}</a>` : esc(item.title)}</h3>
+        <h3 class="card-title">${url ? `<a data-personal-visit="${esc(item.id)}" href="${esc(url)}"${linkAttrs(url)}>${esc(item.title)}</a>` : esc(item.title)}</h3>
         ${item.description ? `<p class="card-desc">${esc(item.description)}</p>` : ''}
         ${tags ? `<div class="card-tags">${tags}</div>` : ''}
         ${stats}
@@ -210,13 +242,19 @@
       .filter((i) => state.cat === 'all' || i.category === state.cat)
       .filter((i) => !state.tag || (i.tags || []).includes(state.tag))
       .filter((i) => !q || [i.title, i.description, ...(i.tags || [])].join(' ').toLowerCase().includes(q))
-      .sort((a, b) => state.sort === 'title'
-        ? (a.title || '').localeCompare(b.title || '', 'ko')
-        : (b.date || '').localeCompare(a.date || ''));
+      .sort((a, b) => {
+        if (state.sort === 'title') return (a.title || '').localeCompare(b.title || '', 'ko');
+        if (state.sort === 'visits') {
+          const count = (personalVisits[b.id] || 0) - (personalVisits[a.id] || 0);
+          if (count) return count;
+        }
+        return compareDates(a, b);
+      });
   }
 
   // data-group="category"면 카테고리 순서대로, 아니면 최신순일 때 연도별로 묶는다
   function groupItems(list) {
+    if (state.sort === 'visits') return [[null, list]];
     if (GROUP === 'category') {
       return CATEGORIES.filter((c) => c.key !== 'all')
         .map((c) => [c, list.filter((i) => i.category === c.key)])
@@ -235,7 +273,7 @@
   function renderGrid() {
     const list = filtered();
     const groups = groupItems(list);
-    const showHeads = GROUP === 'category' || groups.length > 1; // 카테고리 설명은 하나만 있어도 보여준다
+    const showHeads = (GROUP === 'category' && state.sort !== 'visits') || groups.length > 1; // 카테고리 설명은 하나만 있어도 보여준다
     const head = (key, group) => {
       if (!key || typeof key !== 'object') {
         return `<h2 class="group-head"><span>${esc(key)}</span><small>${group.length}${esc(unitOf(group))}</small></h2>`;
@@ -260,7 +298,7 @@
   }
 
   function renderFeatured() {
-    const list = items.filter((i) => i.featured);
+    const list = state.sort === 'visits' ? [] : items.filter((i) => i.featured);
     $('#featured-section').hidden = list.length === 0;
     $('#featured').className = listClass;
     $('#featured').innerHTML = list.map(itemHTML).join('');
@@ -346,6 +384,7 @@
   }
 
   function update() {
+    renderFeatured();
     renderTabs();
     renderChips();
     renderGrid();
@@ -388,10 +427,33 @@
     });
     $('#sort').addEventListener('change', (e) => { state.sort = e.target.value; update(); });
     $('#reset').addEventListener('click', () => {
-      Object.assign(state, { cat: 'all', tag: '', q: '', sort: 'date' });
+      Object.assign(state, { cat: 'all', tag: '', q: '', sort: DEFAULT_SORT });
       update();
     });
     window.addEventListener('hashchange', () => { readHash(); update(); });
+    if (VIEW === 'cards') {
+      const trackOpen = (e) => {
+        if (e.defaultPrevented || (e.type === 'auxclick' ? e.button !== 1 : e.button !== 0)) return;
+        const link = e.target.closest('a[data-personal-visit]');
+        if (!link) return;
+        recordVisit(link.dataset.personalVisit);
+        // Wait until the link's default navigation has completed before changing the DOM.
+        if (state.sort === 'visits') setTimeout(renderGrid, 0);
+      };
+      document.addEventListener('click', trackOpen);
+      document.addEventListener('auxclick', trackOpen);
+      window.addEventListener('storage', (e) => {
+        if (e.key !== VISIT_KEY && e.key !== null) return;
+        personalVisits = readVisits();
+        if (state.sort === 'visits') renderGrid();
+      });
+      window.addEventListener('pageshow', (e) => {
+        if (e.persisted) {
+          personalVisits = readVisits();
+          if (state.sort === 'visits') renderGrid();
+        }
+      });
+    }
 
     // 터치 기기: 첫 탭은 표지를 뒤집어 요약을 보여주고, 두 번째 탭에 원문으로 이동
     if (VIEW === 'shelf') {
@@ -433,7 +495,6 @@
     }
     readHash();
     renderStats();
-    renderFeatured();
     update();
     loadAnalytics();
   }
