@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-27T00:54:31.991204+00:00",
+  "updatedAt": "2026-12-27T07:21:18.972791+00:00",
   "sites": {
     "nadle": {
       "today": {
@@ -76,20 +76,20 @@
     },
     "character-adv": {
       "today": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 2,
+        "views": 3
       },
       "days7": {
-        "visitors": 4,
-        "views": 18
+        "visitors": 5,
+        "views": 21
       },
       "days30": {
-        "visitors": 7,
-        "views": 129
+        "visitors": 8,
+        "views": 132
       },
       "all": {
-        "visitors": 51,
-        "views": 258
+        "visitors": 52,
+        "views": 261
       }
     },
     "fam": {
@@ -148,20 +148,20 @@
     },
     "6cc": {
       "today": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 1
       },
       "days7": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 1
       },
       "days30": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 1
       },
       "all": {
-        "visitors": 0,
-        "views": 0
+        "visitors": 1,
+        "views": 1
       }
     },
     "gongsa-map": {
@@ -184,38 +184,38 @@
     },
     "land-scout": {
       "today": {
-        "visitors": 1,
-        "views": 1
+        "visitors": 2,
+        "views": 12
       },
       "days7": {
         "visitors": 2,
-        "views": 58
+        "views": 69
       },
       "days30": {
         "visitors": 3,
-        "views": 80
+        "views": 91
       },
       "all": {
         "visitors": 5,
-        "views": 94
+        "views": 105
       }
     },
     "pmj-log": {
       "today": {
-        "visitors": 1,
-        "views": 1
+        "visitors": 2,
+        "views": 17
       },
       "days7": {
         "visitors": 3,
-        "views": 39
+        "views": 55
       },
       "days30": {
         "visitors": 9,
-        "views": 137
+        "views": 153
       },
       "all": {
         "visitors": 11,
-        "views": 217
+        "views": 233
       }
     }
   }
