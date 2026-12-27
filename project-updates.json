@@ -10,42 +10,52 @@
       "updated_at": "2026-12-27T02:34:51Z"
     },
     "gongsa-map": {
-      "updated_at": "2026-12-12T22:10:05Z"
+      "updated_at": "2026-12-12T22:10:05Z",
+      "public_etag": "\"323e0aef6e97af01bd5ed3a6c2cee010\""
     },
     "sigma": {
       "updated_at": "2026-12-21T10:58:23Z"
     },
     "fam": {
-      "updated_at": "2026-11-27T23:03:55Z"
+      "updated_at": "2026-11-27T23:03:55Z",
+      "public_etag": "\"65c3ea6d145f180e232073f62844b502\""
     },
     "taxis-web": {
       "updated_at": "2026-11-27T23:03:50Z"
     },
     "udongjeon": {
-      "updated_at": "2026-11-27T23:09:59Z"
+      "updated_at": "2026-11-27T23:09:59Z",
+      "public_etag": "\"07f669bb790db1d61b9f0739f21619ec\""
     },
     "storybeat": {
-      "updated_at": "2026-11-27T23:03:53Z"
+      "updated_at": "2026-11-27T23:03:53Z",
+      "public_etag": "\"638e68027005c1f814f8f8c440fa085e\""
     },
     "dodgepoop": {
-      "updated_at": "2026-12-14T03:59:57Z"
+      "updated_at": "2026-12-14T03:59:57Z",
+      "public_etag": "\"b34f5b8eb99b8a574b4b1204f1b8c089\""
     },
     "6cc": {
-      "updated_at": "2026-11-27T23:04:01Z"
+      "updated_at": "2026-11-27T23:04:01Z",
+      "public_etag": "\"3babb4a2026b3ab7d0e7fa30c93758bc\""
     },
     "dedu": {
       "updated_at": "2026-11-27T23:03:58Z"
     },
     "character-adv": {
-      "updated_at": "2026-12-20T01:36:45Z"
+      "updated_at": "2026-12-20T01:36:45Z",
+      "public_etag": "\"e7db705b286af391f877e72b3a054298\""
     },
     "daa-lab": {
-      "updated_at": "2026-12-02T02:22:03Z"
+      "updated_at": "2026-12-02T02:22:03Z",
+      "public_etag": "\"c07a76f7efa09416bc7e56018c916fb9\""
     },
     "bolt-ar": {
       "updated_at": "2026-12-25",
       "date_only": true,
       "source_blocked": true
-    }
+    },
+    "getdesign": {},
+    "books-euiyun": {}
   }
 }
