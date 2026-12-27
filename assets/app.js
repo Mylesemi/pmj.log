@@ -77,17 +77,21 @@
   let personalVisits = VIEW === 'cards' ? readVisits() : Object.create(null);
   function recordVisit(id) {
     if (VIEW !== 'cards' || !items.some((item) => item.id === id && item.url && !isGitHub(item.url))) return;
-    try {
-      const counts = Object.assign(Object.create(null), personalVisits, readVisits());
-      counts[id] = Math.min(Number.MAX_SAFE_INTEGER, Math.max(counts[id] || 0, personalVisits[id] || 0) + 1);
-      personalVisits = counts;
-      localStorage.setItem(VISIT_KEY, JSON.stringify(counts));
-    } catch (err) {
-      // A blocked persistence API must not prevent opening the service.
-      personalVisits[id] = Math.min(Number.MAX_SAFE_INTEGER, personalVisits[id] || 1);
-    }
+    const counts = Object.assign(Object.create(null), personalVisits);
+    for (const [key,value] of Object.entries(readVisits())) counts[key] = Math.max(counts[key] || 0, value);
+    counts[id] = Math.min(Number.MAX_SAFE_INTEGER, (counts[id] || 0) + 1);
+    personalVisits = counts;
+    try { localStorage.setItem(VISIT_KEY, JSON.stringify(counts)); } catch (_) {}
   }
-  function compareDates(a, b) {
+  const updatedTime = (item) => Date.parse(item.updated_at || '') || 0;
+  const registeredTime = (item) => Date.parse(item.date || '') || 0;
+  const dateKST = (value) => {
+    if (!value || !Number.isFinite(Date.parse(value))) return '';
+    if (/^\d{4}-\d{2}-\d{2}$/.test(value)) return value;
+    return new Date(Date.parse(value)+9*3600000).toISOString().slice(0,10);
+  };
+  function compareDates(a,b) {
+    if (VIEW==='cards') return updatedTime(b)-updatedTime(a) || registeredTime(b)-registeredTime(a) || (a.title || '').localeCompare(b.title || '', 'ko');
     return (b.date || '').localeCompare(a.date || '');
   }
   const state = { cat: 'all', tag: '', q: '', sort: DEFAULT_SORT };
@@ -111,7 +115,7 @@
     state.tag = p.get('tag') || '';
     state.q = p.get('q') || '';
     const sort = p.get('sort');
-    state.sort = sort === 'title' || sort === 'date' || (VIEW === 'cards' && sort === 'visits') ? sort : DEFAULT_SORT;
+    state.sort = sort === 'title' || (VIEW === 'cards' ? ['visits','updated'].includes(sort) : sort === 'date') ? sort : DEFAULT_SORT;
   }
   function writeHash() {
     const p = new URLSearchParams();
@@ -207,6 +211,7 @@
     const stats = IS_OWNER && ['tool','life','education','finance','game','lab'].includes(item.category) && /^https?:/.test(url || '')
       ? `<div class="visitor-stat" aria-label="최근 30일 방문 통계"><span data-visitor-count="${esc(item.id)}">${visitorSummary(item.id)}</span><button class="visitor-query-btn" type="button" data-visitor-id="${esc(item.id)}" aria-label="${esc(item.title)} 방문자 수 조회" aria-haspopup="dialog" aria-controls="visitor-dialog">방문자 수 조회</button></div>` : '';
     // 추가 링크 (예: 오프라인 버전, 다운로드)
+    const visits = personalVisits[item.id] || 0;
     const extra = (item.links || []).filter((l) => !isGitHub(l.url)).map((l) => `<a class="card-link sub" href="${esc(l.url)}"${linkAttrs(l.url)}>${esc(l.label)}${ICONS.arrow}</a>`).join('');
     return `
       <article class="card" data-cat="${esc(item.category)}"${color}>
@@ -214,7 +219,7 @@
           <span class="card-tile" aria-hidden="true">${icon}</span>
           <span class="card-head-text">
             <span class="card-kicker">${esc(kind)}${item.kind ? `<i>·</i>${esc(item.kind)}` : ''}</span>
-            <time class="card-date" datetime="${esc(item.date || '')}">${esc((item.date || '').replaceAll('-', '.'))}</time>
+            <time class="card-date" datetime="${esc(dateKST(item.updated_at || item.date))}">${item.updated_at ? '업데이트 ' : item.date ? '등록 ' : ''}${esc(dateKST(item.updated_at || item.date).replaceAll('-', '.'))}</time>
           </span>
         </div>
         <h3 class="card-title">${url ? `<a data-personal-visit="${esc(item.id)}" href="${esc(url)}"${linkAttrs(url)}>${esc(item.title)}</a>` : esc(item.title)}</h3>
@@ -222,7 +227,8 @@
         ${tags ? `<div class="card-tags">${tags}</div>` : ''}
         ${stats}
         <div class="card-foot">
-          ${url ? `<span class="card-link">열기${ICONS.arrow}</span>` : '' }
+          ${url ? `<a class="card-link primary-open" data-personal-visit="${esc(item.id)}" href="${esc(url)}"${linkAttrs(url)}>열기${ICONS.arrow}</a>` : '' }
+          ${visits ? `<span class="personal-visit-count" aria-label="이 브라우저에서 ${visits}회 열기">내 방문 ${visits}회</span>` : ''}
           ${extra}
         </div>
       </article>`;
@@ -254,7 +260,7 @@
 
   // data-group="category"면 카테고리 순서대로, 아니면 최신순일 때 연도별로 묶는다
   function groupItems(list) {
-    if (state.sort === 'visits') return [[null, list]];
+    if (VIEW === 'cards') return [[null, list]];
     if (GROUP === 'category') {
       return CATEGORIES.filter((c) => c.key !== 'all')
         .map((c) => [c, list.filter((i) => i.category === c.key)])
@@ -273,7 +279,7 @@
   function renderGrid() {
     const list = filtered();
     const groups = groupItems(list);
-    const showHeads = (GROUP === 'category' && state.sort !== 'visits') || groups.length > 1; // 카테고리 설명은 하나만 있어도 보여준다
+    const showHeads = VIEW !== 'cards' && ((GROUP === 'category') || groups.length > 1); // 카테고리 설명은 하나만 있어도 보여준다
     const head = (key, group) => {
       if (!key || typeof key !== 'object') {
         return `<h2 class="group-head"><span>${esc(key)}</span><small>${group.length}${esc(unitOf(group))}</small></h2>`;
@@ -294,11 +300,13 @@
         <div class="${listClass}">${group.map(itemHTML).join('')}</div>
       </section>`).join('');
     $('#empty').hidden = list.length > 0;
-    $('#result-count').textContent = `${list.length}${unitOf(list)}`;
+    $('#result-count').textContent = `${list.length}${unitOf(list)}` + (VIEW==='cards' && state.sort==='visits'
+      ? (Object.values(personalVisits).some(n=>n>0) ? ' · 이 브라우저에서 열어본 횟수 순' : ' · 방문 기록이 쌓이면 자동 정렬')
+      : VIEW==='cards' && state.sort==='updated' ? ' · 실제 업데이트 확인일 순' : '');
   }
 
   function renderFeatured() {
-    const list = state.sort === 'visits' ? [] : items.filter((i) => i.featured);
+    const list = VIEW === 'cards' ? [] : items.filter((i) => i.featured);
     $('#featured-section').hidden = list.length === 0;
     $('#featured').className = listClass;
     $('#featured').innerHTML = list.map(itemHTML).join('');
@@ -440,19 +448,20 @@
         // Wait until the link's default navigation has completed before changing the DOM.
         if (state.sort === 'visits') setTimeout(renderGrid, 0);
       };
-      document.addEventListener('click', trackOpen);
-      document.addEventListener('auxclick', trackOpen);
+      document.addEventListener('click', trackOpen, true);
+      document.addEventListener('auxclick', trackOpen, true);
       window.addEventListener('storage', (e) => {
         if (e.key !== VISIT_KEY && e.key !== null) return;
         personalVisits = readVisits();
         if (state.sort === 'visits') renderGrid();
       });
-      window.addEventListener('pageshow', (e) => {
-        if (e.persisted) {
-          personalVisits = readVisits();
-          if (state.sort === 'visits') renderGrid();
-        }
-      });
+      const refreshVisits = () => {
+        for (const [id,value] of Object.entries(readVisits())) personalVisits[id]=Math.max(personalVisits[id] || 0,value);
+        if (state.sort === 'visits') renderGrid();
+      };
+      window.addEventListener('pageshow',refreshVisits);
+      window.addEventListener('focus',refreshVisits);
+      document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')refreshVisits();});
     }
 
     // 터치 기기: 첫 탭은 표지를 뒤집어 요약을 보여주고, 두 번째 탭에 원문으로 이동
@@ -481,11 +490,23 @@
       const res = await fetch(DATA_SRC, { cache: 'no-cache' });
       if (!res.ok) throw new Error(res.status);
       const data = await res.json();
+      if (VIEW==='cards') {
+        try {
+          const response=await fetch('./project-updates.json',{cache:'no-cache'});
+          if(response.ok) {
+            const updates=(await response.json()).items || {};
+            for(const item of data.items || []) {
+              const value=updates[item.id]?.updated_at;
+              if(typeof value==='string' && Number.isFinite(Date.parse(value))) item.updated_at=value;
+            }
+          }
+        } catch (_) {} // Keep the portal usable if date metadata is temporarily unavailable.
+      }
       $('#loading').hidden = true;
       setCategories(Array.isArray(data.categories) && data.categories.length ? data.categories : DEFAULT_CATEGORIES);
       items = (data.items || []).filter((i) => i && i.title && (VIEW === 'cards' || (i.url && !isGitHub(i.url))));
       renderProfile(data.profile);
-      const updated = items.map((i) => i.date || '').sort().pop();
+      const updated = items.map((i) => dateKST(VIEW==='cards' ? i.updated_at || i.date : i.date)).sort().pop();
       if (updated) $('#updated').textContent = `마지막 업데이트 ${updated.replaceAll('-', '.')}`;
     } catch (err) {
       $('#loading').hidden = true;

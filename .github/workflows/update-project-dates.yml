@@ -1,0 +1,44 @@
+name: Update project dates
+on:
+  schedule:
+    - cron: '10 21 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/update_project_dates.py
+      - .github/workflows/update-project-dates.yml
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: project-dates
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify update metadata logic
+        run: python -m unittest discover -s tests -p 'test_project_dates.py'
+      - name: Check public project updates
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/update_project_dates.py
+      - name: Save changed dates
+        run: |
+          if git diff --quiet -- project-updates.json; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add project-updates.json
+          git commit -m "Refresh public project update dates"
+          git pull --rebase origin main
+          git push
+      - name: Publish metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
