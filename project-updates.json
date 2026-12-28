@@ -1,13 +1,13 @@
 {
   "items": {
     "movi": {
-      "updated_at": "2026-12-26T11:31:56Z"
+      "updated_at": "2026-12-27T03:33:59Z"
     },
     "nadle": {
-      "updated_at": "2026-12-20T22:03:58Z"
+      "updated_at": "2026-12-27T22:08:13Z"
     },
     "land-scout": {
-      "updated_at": "2026-12-27T02:34:51Z"
+      "updated_at": "2026-12-27T06:08:04Z"
     },
     "gongsa-map": {
       "updated_at": "2026-12-12T22:10:05Z",
@@ -43,8 +43,8 @@
       "updated_at": "2026-11-27T23:03:58Z"
     },
     "character-adv": {
-      "updated_at": "2026-12-20T01:36:45Z",
-      "public_etag": "\"e7db705b286af391f877e72b3a054298\""
+      "updated_at": "2026-12-28T00:57:00.868338+00:00",
+      "public_etag": "\"925251430574b8921a7aea18b0a05496\""
     },
     "daa-lab": {
       "updated_at": "2026-12-02T02:22:03Z",
