@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-28T09:55:11.617203+00:00",
+  "updatedAt": "2026-12-28T20:53:02.313425+00:00",
   "sites": {
     "nadle": {
       "today": {
@@ -13,7 +13,7 @@
       },
       "days30": {
         "visitors": 2,
-        "views": 63
+        "views": 58
       },
       "all": {
         "visitors": 4,
@@ -81,15 +81,15 @@
       },
       "days7": {
         "visitors": 5,
-        "views": 21
+        "views": 22
       },
       "days30": {
         "visitors": 7,
-        "views": 129
+        "views": 126
       },
       "all": {
         "visitors": 52,
-        "views": 261
+        "views": 262
       }
     },
     "fam": {
@@ -117,11 +117,11 @@
       },
       "days7": {
         "visitors": 2,
-        "views": 10
+        "views": 8
       },
       "days30": {
         "visitors": 3,
-        "views": 48
+        "views": 45
       },
       "all": {
         "visitors": 11,
@@ -189,15 +189,15 @@
       },
       "days7": {
         "visitors": 2,
-        "views": 51
+        "views": 47
       },
       "days30": {
         "visitors": 2,
-        "views": 93
+        "views": 84
       },
       "all": {
         "visitors": 5,
-        "views": 108
+        "views": 110
       }
     },
     "pmj-log": {
@@ -207,7 +207,7 @@
       },
       "days7": {
         "visitors": 3,
-        "views": 56
+        "views": 58
       },
       "days30": {
         "visitors": 6,
@@ -215,7 +215,7 @@
       },
       "all": {
         "visitors": 11,
-        "views": 236
+        "views": 238
       }
     }
   }
