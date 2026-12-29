@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-29T12:44:05.172619+00:00",
+  "updatedAt": "2026-12-29T20:50:07.669888+00:00",
   "sites": {
     "nadle": {
       "today": {
@@ -13,7 +13,7 @@
       },
       "days30": {
         "visitors": 2,
-        "views": 58
+        "views": 57
       },
       "all": {
         "visitors": 4,
@@ -58,8 +58,8 @@
     },
     "sigma": {
       "today": {
-        "visitors": 1,
-        "views": 1
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 1,
@@ -67,7 +67,7 @@
       },
       "days30": {
         "visitors": 5,
-        "views": 42
+        "views": 40
       },
       "all": {
         "visitors": 9,
@@ -85,7 +85,7 @@
       },
       "days30": {
         "visitors": 7,
-        "views": 126
+        "views": 125
       },
       "all": {
         "visitors": 52,
@@ -117,7 +117,7 @@
       },
       "days7": {
         "visitors": 2,
-        "views": 8
+        "views": 5
       },
       "days30": {
         "visitors": 3,
@@ -189,11 +189,11 @@
       },
       "days7": {
         "visitors": 2,
-        "views": 47
+        "views": 29
       },
       "days30": {
         "visitors": 2,
-        "views": 84
+        "views": 77
       },
       "all": {
         "visitors": 5,
@@ -202,8 +202,8 @@
     },
     "pmj-log": {
       "today": {
-        "visitors": 4,
-        "views": 6
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 5,
@@ -211,7 +211,7 @@
       },
       "days30": {
         "visitors": 8,
-        "views": 127
+        "views": 125
       },
       "all": {
         "visitors": 13,
@@ -220,20 +220,20 @@
     },
     "daily-news-in-english": {
       "today": {
-        "visitors": 3,
-        "views": 3
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
-        "visitors": 3,
-        "views": 3
+        "visitors": 4,
+        "views": 4
       },
       "days30": {
-        "visitors": 3,
-        "views": 3
+        "visitors": 4,
+        "views": 4
       },
       "all": {
-        "visitors": 3,
-        "views": 3
+        "visitors": 4,
+        "views": 4
       }
     }
   }
