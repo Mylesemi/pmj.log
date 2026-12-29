@@ -11,6 +11,23 @@
   },
   "items": [
     {
+      "id": "daily-news-in-english",
+      "title": "Daily News in English · 영어 데일리 뉴스",
+      "description": "국내외 주요 뉴스를 매일 영어로 듣고, 한국어 해석과 핵심 표현으로 학습해요.",
+      "category": "education",
+      "tags": [
+        "영어",
+        "뉴스",
+        "리스닝",
+        "표현 학습"
+      ],
+      "url": "https://daily-news-in-english.semimirr.chatgpt.site/",
+      "date": "2026-12-29",
+      "color": "#147d78",
+      "icon": "book-open",
+      "kind": "웹앱"
+    },
+    {
       "id": "bolt-ar",
       "title": "BOLT AR · 멀티플레이 AR 게임",
       "description": "스마트폰 카메라를 활용해 친구와 가상의 AR 대결을 즐기는 멀티플레이 게임.",

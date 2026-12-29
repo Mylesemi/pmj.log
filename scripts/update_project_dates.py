@@ -29,6 +29,24 @@ def commit_date(repo):
     with urlopen(Request(url, headers=headers), timeout=12) as res:
         return json.load(res)["commit"]["committer"]["date"]
 
+def daily_news_revision():
+    # The public feed updates independently of the application deployment.
+    url = "https://daily-news-in-english.semimirr.chatgpt.site/api/editions"
+    with urlopen(Request(url, headers={"User-Agent": "PlogUpdateDates/1.0"}), timeout=25) as res:
+        editions = json.load(res).get("editions", [])
+    revisions = []
+    for edition in editions:
+        value = edition.get("revision")
+        if not isinstance(value, str):
+            continue
+        try:
+            moment = datetime.fromisoformat(value.replace("Z", "+00:00"))
+            if moment.tzinfo is not None and moment <= datetime.now(timezone.utc):
+                revisions.append(moment)
+        except ValueError:
+            continue
+    return max(revisions).isoformat() if revisions else None
+
 def fingerprint(url):
     p = urlsplit(url)
     if p.scheme != "https" or not p.hostname or not p.hostname.endswith(".vercel.app") or p.username or p.password:
@@ -63,6 +81,11 @@ def refresh(projects, data):
                 if newer(entry,value):
                     entry["updated_at"]=value
                     entry.pop("date_only",None)
+            elif ident == "daily-news-in-english":
+                value = daily_news_revision()
+                if newer(entry, value):
+                    entry["updated_at"] = value
+                    entry.pop("date_only", None)
             elif project.get("url") and not entry.get("source_blocked"):
                 tag=fingerprint(project["url"])
                 if not tag: continue

@@ -50,6 +50,10 @@
       "id": "pmj-log",
       "host": "mylesemi.github.io",
       "pathPrefix": "/pmj.log/"
+    },
+    {
+      "id": "daily-news-in-english",
+      "host": "daily-news-in-english.semimirr.chatgpt.site"
     }
   ]
 }
