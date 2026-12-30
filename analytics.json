@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-30T09:29:00.948893+00:00",
+  "updatedAt": "2026-12-30T17:44:17.684219+00:00",
   "sites": {
     "nadle": {
       "today": {
@@ -13,7 +13,7 @@
       },
       "days30": {
         "visitors": 2,
-        "views": 57
+        "views": 51
       },
       "all": {
         "visitors": 4,
@@ -67,7 +67,7 @@
       },
       "days30": {
         "visitors": 5,
-        "views": 40
+        "views": 39
       },
       "all": {
         "visitors": 9,
@@ -80,8 +80,8 @@
         "views": 0
       },
       "days7": {
-        "visitors": 5,
-        "views": 22
+        "visitors": 3,
+        "views": 10
       },
       "days30": {
         "visitors": 7,
@@ -112,20 +112,20 @@
     },
     "dodgepoop": {
       "today": {
-        "visitors": 6,
-        "views": 22
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 7,
-        "views": 27
+        "views": 37
       },
       "days30": {
         "visitors": 7,
-        "views": 67
+        "views": 76
       },
       "all": {
         "visitors": 14,
-        "views": 94
+        "views": 104
       }
     },
     "udongjeon": {
@@ -189,11 +189,11 @@
       },
       "days7": {
         "visitors": 2,
-        "views": 29
+        "views": 19
       },
       "days30": {
         "visitors": 2,
-        "views": 77
+        "views": 76
       },
       "all": {
         "visitors": 5,
@@ -202,26 +202,26 @@
     },
     "pmj-log": {
       "today": {
-        "visitors": 1,
-        "views": 6
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 5,
-        "views": 70
+        "views": 75
       },
       "days30": {
         "visitors": 8,
-        "views": 131
+        "views": 133
       },
       "all": {
         "visitors": 13,
-        "views": 250
+        "views": 255
       }
     },
     "daily-news-in-english": {
       "today": {
-        "visitors": 1,
-        "views": 1
+        "visitors": 0,
+        "views": 0
       },
       "days7": {
         "visitors": 5,
