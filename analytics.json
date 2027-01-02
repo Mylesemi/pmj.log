@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2027-01-02T07:52:41.139451+00:00",
+  "updatedAt": "2027-01-02T15:27:12.667143+00:00",
   "sites": {
     "nadle": {
       "today": {
@@ -13,7 +13,7 @@
       },
       "days30": {
         "visitors": 2,
-        "views": 41
+        "views": 32
       },
       "all": {
         "visitors": 4,
@@ -30,8 +30,8 @@
         "views": 0
       },
       "days30": {
-        "visitors": 1,
-        "views": 1
+        "visitors": 0,
+        "views": 0
       },
       "all": {
         "visitors": 1,
@@ -62,16 +62,16 @@
         "views": 0
       },
       "days7": {
-        "visitors": 1,
-        "views": 1
+        "visitors": 2,
+        "views": 14
       },
       "days30": {
-        "visitors": 5,
-        "views": 33
+        "visitors": 3,
+        "views": 21
       },
       "all": {
         "visitors": 9,
-        "views": 90
+        "views": 103
       }
     },
     "character-adv": {
@@ -81,15 +81,15 @@
       },
       "days7": {
         "visitors": 2,
-        "views": 4
+        "views": 3
       },
       "days30": {
-        "visitors": 7,
-        "views": 125
+        "visitors": 8,
+        "views": 127
       },
       "all": {
-        "visitors": 52,
-        "views": 262
+        "visitors": 53,
+        "views": 264
       }
     },
     "fam": {
@@ -152,8 +152,8 @@
         "views": 0
       },
       "days7": {
-        "visitors": 1,
-        "views": 1
+        "visitors": 0,
+        "views": 0
       },
       "days30": {
         "visitors": 1,
@@ -188,12 +188,12 @@
         "views": 0
       },
       "days7": {
-        "visitors": 2,
-        "views": 17
+        "visitors": 1,
+        "views": 2
       },
       "days30": {
         "visitors": 2,
-        "views": 76
+        "views": 75
       },
       "all": {
         "visitors": 5,
@@ -206,16 +206,16 @@
         "views": 0
       },
       "days7": {
-        "visitors": 4,
-        "views": 52
+        "visitors": 6,
+        "views": 38
       },
       "days30": {
-        "visitors": 7,
-        "views": 139
+        "visitors": 8,
+        "views": 141
       },
       "all": {
-        "visitors": 13,
-        "views": 268
+        "visitors": 15,
+        "views": 274
       }
     },
     "daily-news-in-english": {
@@ -224,16 +224,16 @@
         "views": 0
       },
       "days7": {
-        "visitors": 5,
-        "views": 6
+        "visitors": 6,
+        "views": 7
       },
       "days30": {
-        "visitors": 5,
-        "views": 6
+        "visitors": 6,
+        "views": 7
       },
       "all": {
-        "visitors": 5,
-        "views": 6
+        "visitors": 6,
+        "views": 7
       }
     }
   }
